@@ -27,4 +27,9 @@ body {
   background:white;
   font-family: var(--font-sans); ;
   color: black;
+   scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
 }

@@ -22,12 +22,30 @@ export default function Home() {
   return (
     <>
       <Header />
-      <About />
-      <Skills />
-      <Experiance />
-      {/* <Testimonial />  */}
-      <Projects />
-      <Footer />
+      
+      <section id="about">
+        <About />
+      </section>
+
+      <section id="skills">
+        <Skills />
+      </section>
+
+      <section id="experiance">
+        <Experiance />
+      </section>
+
+      {/* <section id="testimonial">
+        <Testimonial />
+      </section> */}
+      
+      <section id="projects">
+        <Projects />
+      </section>
+
+      <section id="contact">
+        <Footer />
+      </section>
     </>
   );
 }

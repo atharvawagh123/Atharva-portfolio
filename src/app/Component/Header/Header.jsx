@@ -21,22 +21,22 @@ export default function Header() {
 
         {/* Desktop Menu */}
         <nav className="hidden md:flex space-x-6 text-gray-700 font-medium">
-          <a className="text-green-700" href="#">
+          <a className="text-green-700" href="#about">
             About
           </a>
-          <a className="text-green-700" href="#">
+          <a className="text-green-700" href="#skills">
             Skills
           </a>
-          <a className="text-green-700" href="#">
-            Experiance
+          <a className="text-green-700" href="#experiance">
+            Experience
           </a>
-          <a className="text-green-700" href="#">
+          {/* <a className="text-green-700" href="#testimonial">
             Testimonial
+          </a> */}
+          <a className="text-green-700" href="#projects">
+            Projects
           </a>
-          <a className="text-green-700" href="#">
-            Project
-          </a>
-          <a className="text-green-700" href="#">
+          <a className="text-green-700" href="#contact">
             Contact
           </a>
         </nav>
